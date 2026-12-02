@@ -8693,15 +8693,15 @@
         "chain_id": "carbon-1",
         "base": "ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118",
         "name": "IRIS Hub Staking Coin",
-        "display": "iris",
-        "symbol": "IRIS",
+        "display": "oldiris",
+        "symbol": "OLDIRIS",
         "denoms": [
             {
                 "denom": "ibc/4E06CF24FEBFB3F5AF645377DCC0B70AA6183BAF6B918B8B6243FCDEB7D38118",
                 "exponent": 0
             },
             {
-                "denom": "iris",
+                "denom": "oldiris",
                 "exponent": 6
             }
         ],
@@ -19849,11 +19849,34 @@
         "chain_id": "osmosis-1",
         "base": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
         "name": "IRISnet",
+        "display": "oldiris",
+        "symbol": "OLDIRIS",
+        "denoms": [
+            {
+                "denom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+                "exponent": 0
+            },
+            {
+                "denom": "oldiris",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg",
+            "valopers_logo": "https://api.valopers.com/logos/osmosis.svg"
+        }
+    },
+    {
+        "chain_name": "osmosis",
+        "chain_id": "osmosis-1",
+        "base": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
+        "name": "IRISnet",
         "display": "iris",
         "symbol": "IRIS",
         "denoms": [
             {
-                "denom": "ibc/7C4D60AA95E5A7558B0A364860979CA34B7FF8AAF255B87AF9E879374470CEC0",
+                "denom": "ibc/E56531F1D827F47AB2BE539DBF37A71715F856D964C1F4C385E3755D27A23E4D",
                 "exponent": 0
             },
             {
@@ -52483,7 +52506,7 @@
         }
     },
     {
-        "chain_name": "irisnet",
+        "chain_name": "irisnet1",
         "chain_id": "irishub-1",
         "base": "uiris",
         "name": "IRISnet",
@@ -52502,6 +52525,29 @@
         "logo_URIs": {
             "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
             "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg"
+        }
+    },
+    {
+        "chain_name": "irisnet",
+        "chain_id": "irishub-2",
+        "base": "uiris",
+        "name": "IRISnet",
+        "display": "iris",
+        "symbol": "IRIS",
+        "denoms": [
+            {
+                "denom": "uiris",
+                "exponent": 0
+            },
+            {
+                "denom": "iris",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/irisnet/images/iris.svg",
+            "valopers_logo": "https://api.valopers.com/logos/iris.svg"
         }
     },
     {
