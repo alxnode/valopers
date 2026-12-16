@@ -499,4 +499,9 @@
         "name": "Bubble Studio",
         "logo": "https://cdn.jsdelivr.net/gh/cauu/bubble-studio-assets@main/images/logos/bubble-logo.png"
     },
+      {
+      "address": "0x07334d1737505b1e6373929446079c46b9ca9cf1f1e5e312f9b9b242424f72bf",
+      "name": "HexaStake",
+      "logo": "https://hexastake.com/favicon.png"
+    }
   ]
