@@ -19599,9 +19599,9 @@
         "chain_name": "xiontestnet2",
         "chain_id": "xion-testnet-2",
         "base": "uxion",
-        "name": "xion",
-        "display": "XION",
-        "symbol": "XION",
+        "name": "Verona",
+        "display": "VERONA",
+        "symbol": "VERONA",
         "denoms": [
             {
                 "denom": "uxion",
@@ -19613,7 +19613,31 @@
             }
         ],
         "logo_URIs": {
-            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/burnt-round.png",
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg",
+            "valopers_logo": "https://api.valopers.com/logos/verona.svg"
+        }
+    },
+    {
+        "chain_name": "xiontestnet2",
+        "chain_id": "xion-testnet-2",
+        "base": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+        "name": "Verona USD",
+        "display": "verUSD",
+        "symbol": "verUSD",
+        "denoms": [
+            {
+                "denom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+                "exponent": 0
+            },
+            {
+                "denom": "verUSD",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg",
             "valopers_logo": "https://api.valopers.com/logos/verona.svg"
         }
     },
@@ -30059,6 +30083,29 @@
         "logo_URIs": {
             "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.png",
             "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verona-main.svg",
+            "valopers_logo": "https://api.valopers.com/logos/verona.svg"
+        }
+    },
+    {
+        "chain_name": "xion",
+        "chain_id": "xion-mainnet-1",
+        "base": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+        "name": "Verona USD",
+        "display": "verUSD",
+        "symbol": "verUSD",
+        "denoms": [
+            {
+                "denom": "factory/xion17grq736740r70awldugfs3mls3stu9haewctv2/verusd",
+                "exponent": 0
+            },
+            {
+                "denom": "verUSD",
+                "exponent": 6
+            }
+        ],
+        "logo_URIs": {
+            "png": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.png",
+            "svg": "https://raw.githubusercontent.com/cosmos/chain-registry/master/xion/images/verusd.svg",
             "valopers_logo": "https://api.valopers.com/logos/verona.svg"
         }
     },
